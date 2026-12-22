@@ -2,6 +2,7 @@
 title: Distillation
 date: 2026-03-15
 description: "How a small model learns from a large one: soft targets, forward and reverse KL, exposure bias, and how distillation is used in real systems."
+draft: true
 kind: Article
 featured: true
 cover: "[[teacher-student.svg]]"

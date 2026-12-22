@@ -2,6 +2,7 @@
 title: Tools and Safety Tuning
 date: 2025-12-31
 description: "Function calling, MCP, and agents, followed by safety training and refusal calibration."
+draft: true
 kind: Article
 aliases:
   - /tools-and-safety-tuning

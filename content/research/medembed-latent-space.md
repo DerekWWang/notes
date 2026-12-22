@@ -2,6 +2,7 @@
 title: Do Models Like Medical Puzzles?
 date: 2026-04-05
 description: "Working notes on using Connections-style word puzzles to probe and train medical embeddings."
+draft: true
 kind: Research
 featured: true
 cover: "[[connections-taxonomy.png]]"

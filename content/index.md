@@ -1,9 +1,9 @@
 ---
 title: Derek's Notes
-description: Articles, research, and day-to-day notes by Derek Wang on LLMs, distillation, mixture of experts, and post-training.
+description: Articles, research, and day-to-day notes by Derek Wang.
 ---
 
-Things I write while learning and building. The pieces I'd point you to first are at the top. More about me is at [rak505.dev](https://rak505.dev).
+Things I write while learning and building. More about me is at [rak505.dev](https://rak505.dev).
 
 ## Featured
 

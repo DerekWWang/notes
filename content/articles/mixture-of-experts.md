@@ -2,6 +2,7 @@
 title: Mixture of Experts (MoE)
 date: 2026-02-25
 description: "From GShard and Switch to Mixtral, DeepSeekMoE, and Engram: how routing works, what breaks at scale, and what the scaling laws say."
+draft: true
 kind: Article
 featured: true
 cover: "[[router.svg]]"

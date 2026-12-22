@@ -45,7 +45,12 @@ body[data-slug$="index"] .content-meta { display: none; }
 
 // Home: featured cards on top, a plain list below.
 body[data-slug="index"] {
-  .bases-view-meta { display: none; }
+  .bases-view-meta,
+  .toc { display: none; }
+
+  // A list with nothing in it disappears along with its heading.
+  .el-pre:has(.bases-empty),
+  .el-h2:has(+ .el-pre .bases-empty) { display: none; }
 
   // A preview would cover the next card, and the cards already say what's inside.
   .popover { display: none; }
@@ -102,4 +107,10 @@ body[data-slug="index"] {
     td a.internal { background: none; padding: 0; color: var(--dark); font-weight: 400; }
     td a.internal:hover { color: var(--secondary); }
   }
+}
+
+// Home before anything is published.
+body[data-slug="index"]:not(:has(.bases-card, .bases-table)) {
+  .right.sidebar { visibility: hidden; }
+  article::after { content: "Nothing published yet."; color: var(--gray); }
 }

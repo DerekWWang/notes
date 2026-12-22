@@ -2,6 +2,7 @@
 title: new site
 date: 2026-09-30
 description: "Moving off the old hand-written HTML site."
+draft: true
 kind: Note
 aliases:
   - /hello-world
