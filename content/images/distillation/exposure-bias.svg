@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 414" role="img" aria-label="Off policy: the student trains only on teacher trajectories, so at inference one error leads into unseen states where errors compound until collapse. On policy: the student samples its own trajectory and the teacher gives a target at every state it visits, including states caused by its own mistakes, so it learns to recover.">
+<style>
+.ink{fill:#2b2620} .ink-s{stroke:#2b2620} .muted{fill:#7a7166} .muted-s{stroke:#7a7166} .teal{fill:#0d9488} .teal-s{stroke:#0d9488} .amber{fill:#d97706} .amber-s{stroke:#d97706} .teal-soft{fill:#0d9488;fill-opacity:.14} .amber-soft{fill:#d97706;fill-opacity:.16} .ink-soft{fill:#2b2620;fill-opacity:.06}
+text{font-family:Georgia,'Times New Roman',serif;font-size:15px} .mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px} .label{font-size:13px}
+@media (prefers-color-scheme: dark){ .ink{fill:#e6dfd0} .ink-s{stroke:#e6dfd0} .muted{fill:#a39a8a} .muted-s{stroke:#a39a8a} .teal,.teal-soft{fill:#4fd1c5} .teal-s{stroke:#4fd1c5} .amber,.amber-soft{fill:#f5b454} .amber-s{stroke:#f5b454} .ink-soft{fill:#e6dfd0} .teal-soft{fill-opacity:.14} .amber-soft{fill-opacity:.16} .ink-soft{fill-opacity:.06} }
+</style>
+<defs><marker id="exposure-bias-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L10,5 L0,9 z" class="ink"/></marker><marker id="exposure-bias-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L10,5 L0,9 z" class="teal"/></marker><marker id="exposure-bias-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L10,5 L0,9 z" class="amber"/></marker><marker id="exposure-bias-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L10,5 L0,9 z" class="muted"/></marker></defs>
+<text x="20" y="30" text-anchor="start" class="ink">Off policy</text>
+<text x="112" y="30" text-anchor="start" class="muted label">student trains only on teacher trajectories</text>
+<path d="M70,80 L148,80" fill="none" class="teal-s" stroke-width="1.5" marker-end="url(#exposure-bias-teal)"/>
+<path d="M170,80 L248,80" fill="none" class="teal-s" stroke-width="1.5" marker-end="url(#exposure-bias-teal)"/>
+<path d="M270,80 L348,80" fill="none" class="teal-s" stroke-width="1.5" marker-end="url(#exposure-bias-teal)"/>
+<path d="M370,80 L448,80" fill="none" class="teal-s" stroke-width="1.5" marker-end="url(#exposure-bias-teal)"/>
+<path d="M470,80 L548,80" fill="none" class="teal-s" stroke-width="1.5" marker-end="url(#exposure-bias-teal)"/>
+<circle cx="60" cy="80" r="9" class="teal-soft teal-s" stroke-width="1.5"/>
+<circle cx="160" cy="80" r="9" class="teal-soft teal-s" stroke-width="1.5"/>
+<circle cx="260" cy="80" r="9" class="teal-soft teal-s" stroke-width="1.5"/>
+<circle cx="360" cy="80" r="9" class="teal-soft teal-s" stroke-width="1.5"/>
+<circle cx="460" cy="80" r="9" class="teal-soft teal-s" stroke-width="1.5"/>
+<circle cx="560" cy="80" r="9" class="teal-soft teal-s" stroke-width="1.5"/>
+<text x="60" y="62" text-anchor="start" class="muted label">teacher states (seen in training)</text>
+<path d="M269.2,84.0 L349.0,119.2" fill="none" class="amber-s" stroke-width="1.5" marker-end="url(#exposure-bias-amber)"/>
+<path d="M369.5,127.0 L448.6,152.3" fill="none" class="amber-s" stroke-width="1.5" marker-end="url(#exposure-bias-amber)"/>
+<path d="M469.7,158.3 L548.3,177.2" fill="none" class="amber-s" stroke-width="1.5" marker-end="url(#exposure-bias-amber)"/>
+<circle cx="360" cy="124" r="9" class="amber-s" fill="none" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="460" cy="156" r="9" class="amber-s" fill="none" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="560" cy="180" r="9" class="amber-s" fill="none" stroke-width="1.5" stroke-dasharray="3 3"/>
+<text x="376" y="118" text-anchor="start" class="amber label">first error</text>
+<text x="578" y="185" text-anchor="start" class="amber label">collapse</text>
+<text x="330" y="196" text-anchor="middle" class="muted label">at inference: unseen states, errors compound</text>
+<line x1="20" y1="220" x2="660" y2="220" class="muted-s" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="20" y="254" text-anchor="start" class="ink">On policy</text>
+<text x="106" y="254" text-anchor="start" class="muted label">student samples its own trajectory during training</text>
+<rect x="40" y="270" width="540" height="26" rx="6" class="teal-soft teal-s" stroke-width="1.5"/>
+<text x="310" y="288" text-anchor="middle" class="label ink">teacher gives a target distribution at every visited state</text>
+<path d="M70.0,340.0 L148.0,340.0" fill="none" class="amber-s" stroke-width="1.5" marker-end="url(#exposure-bias-amber)"/>
+<path d="M169.5,343.0 L248.6,368.3" fill="none" class="amber-s" stroke-width="1.5" marker-end="url(#exposure-bias-amber)"/>
+<path d="M269.9,370.8 L348.1,361.4" fill="none" class="amber-s" stroke-width="1.5" marker-end="url(#exposure-bias-amber)"/>
+<path d="M369.9,358.6 L448.1,347.7" fill="none" class="amber-s" stroke-width="1.5" marker-end="url(#exposure-bias-amber)"/>
+<path d="M470.0,345.4 L548.0,340.7" fill="none" class="amber-s" stroke-width="1.5" marker-end="url(#exposure-bias-amber)"/>
+<path d="M60,298 L60,328" fill="none" class="teal-s" stroke-width="1.5" marker-end="url(#exposure-bias-teal)"/>
+<circle cx="60" cy="340" r="9" class="amber-soft amber-s" stroke-width="1.5"/>
+<path d="M160,298 L160,328" fill="none" class="teal-s" stroke-width="1.5" marker-end="url(#exposure-bias-teal)"/>
+<circle cx="160" cy="340" r="9" class="amber-soft amber-s" stroke-width="1.5"/>
+<path d="M260,298 L260,360" fill="none" class="teal-s" stroke-width="1.5" marker-end="url(#exposure-bias-teal)"/>
+<circle cx="260" cy="372" r="9" class="amber-soft amber-s" stroke-width="1.5"/>
+<path d="M360,298 L360,348" fill="none" class="teal-s" stroke-width="1.5" marker-end="url(#exposure-bias-teal)"/>
+<circle cx="360" cy="360" r="9" class="amber-soft amber-s" stroke-width="1.5"/>
+<path d="M460,298 L460,334" fill="none" class="teal-s" stroke-width="1.5" marker-end="url(#exposure-bias-teal)"/>
+<circle cx="460" cy="346" r="9" class="amber-soft amber-s" stroke-width="1.5"/>
+<path d="M560,298 L560,328" fill="none" class="teal-s" stroke-width="1.5" marker-end="url(#exposure-bias-teal)"/>
+<circle cx="560" cy="340" r="9" class="amber-soft amber-s" stroke-width="1.5"/>
+<text x="260" y="402" text-anchor="middle" class="amber label">student mistake, still corrected</text>
+<text x="578" y="345" text-anchor="start" class="amber label">recovers</text>
+</svg>

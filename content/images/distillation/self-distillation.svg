@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 334" role="img" aria-label="Self distillation for fine tuning. A frozen snapshot of the base model taken before fine tuning acts as the teacher. A fine-tuned copy of the model is trained on new task data with the task loss plus a KL penalty that keeps it close to the frozen snapshot.">
+<style>
+.ink{fill:#2b2620} .ink-s{stroke:#2b2620} .muted{fill:#7a7166} .muted-s{stroke:#7a7166} .teal{fill:#0d9488} .teal-s{stroke:#0d9488} .amber{fill:#d97706} .amber-s{stroke:#d97706} .teal-soft{fill:#0d9488;fill-opacity:.14} .amber-soft{fill:#d97706;fill-opacity:.16} .ink-soft{fill:#2b2620;fill-opacity:.06}
+text{font-family:Georgia,'Times New Roman',serif;font-size:15px} .mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px} .label{font-size:13px}
+@media (prefers-color-scheme: dark){ .ink{fill:#e6dfd0} .ink-s{stroke:#e6dfd0} .muted{fill:#a39a8a} .muted-s{stroke:#a39a8a} .teal,.teal-soft{fill:#4fd1c5} .teal-s{stroke:#4fd1c5} .amber,.amber-soft{fill:#f5b454} .amber-s{stroke:#f5b454} .ink-soft{fill:#e6dfd0} .teal-soft{fill-opacity:.14} .amber-soft{fill-opacity:.16} .ink-soft{fill-opacity:.06} }
+</style>
+<defs><marker id="self-distillation-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L10,5 L0,9 z" class="ink"/></marker><marker id="self-distillation-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L10,5 L0,9 z" class="teal"/></marker><marker id="self-distillation-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L10,5 L0,9 z" class="amber"/></marker><marker id="self-distillation-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L10,5 L0,9 z" class="muted"/></marker></defs>
+<rect x="20" y="116" width="150" height="60" rx="6" class="ink-soft ink-s" stroke-width="1.5"/>
+<text x="95" y="142" text-anchor="middle" class="ink">Base model</text>
+<text x="95" y="162" text-anchor="middle" class="muted label">before fine tuning</text>
+<rect x="250" y="30" width="190" height="60" rx="6" class="teal-soft teal-s" stroke-width="1.5"/>
+<text x="345" y="56" text-anchor="middle" class="ink">Frozen snapshot</text>
+<text x="345" y="76" text-anchor="middle" class="muted label">teacher, no updates</text>
+<rect x="250" y="196" width="190" height="60" rx="6" class="amber-soft amber-s" stroke-width="1.5"/>
+<text x="345" y="222" text-anchor="middle" class="ink">Student</text>
+<text x="345" y="242" text-anchor="middle" class="muted label">fine-tuned copy</text>
+<path d="M170,132 L247,70" fill="none" class="teal-s" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#self-distillation-teal)"/>
+<text x="196" y="88" text-anchor="end" class="muted label">snapshot</text>
+<path d="M170,160 L247,214" fill="none" class="amber-s" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#self-distillation-amber)"/>
+<text x="194" y="206" text-anchor="end" class="muted label">initialize</text>
+<rect x="20" y="278" width="150" height="40" rx="6" class="ink-soft ink-s" stroke-width="1.5"/>
+<text x="95" y="303" text-anchor="middle" class="ink">New task data</text>
+<path d="M170,296 L247,244" fill="none" class="ink-s" stroke-width="1.5" marker-end="url(#self-distillation-ink)"/>
+<rect x="500" y="98" width="160" height="56" rx="6" class="ink-soft ink-s" stroke-width="1.5"/>
+<text x="580" y="121" text-anchor="middle" class="ink">KL penalty</text>
+<text x="580" y="141" text-anchor="middle" class="mono muted">stay near snapshot</text>
+<rect x="500" y="214" width="160" height="56" rx="6" class="ink-soft ink-s" stroke-width="1.5"/>
+<text x="580" y="237" text-anchor="middle" class="ink">Task loss</text>
+<text x="580" y="257" text-anchor="middle" class="mono muted">learn new task</text>
+<path d="M440,72 L497,112" fill="none" class="teal-s" stroke-width="1.5" marker-end="url(#self-distillation-teal)"/>
+<path d="M440,212 L497,142" fill="none" class="amber-s" stroke-width="1.5" marker-end="url(#self-distillation-amber)"/>
+<path d="M440,236 L497,240" fill="none" class="amber-s" stroke-width="1.5" marker-end="url(#self-distillation-amber)"/>
+<text x="580" y="300" text-anchor="middle" class="label ink">total = task loss + KL</text>
+<text x="580" y="318" text-anchor="middle" class="muted label">updates only the student</text>
+</svg>

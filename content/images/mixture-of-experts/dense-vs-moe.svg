@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 280" role="img" aria-label="Dense FFN layer where every token passes through one large FFN, compared with an MoE layer where a router sends each token to only a few of N experts.">
+<style>
+.ink{fill:#2b2620} .ink-s{stroke:#2b2620} .muted{fill:#7a7166} .muted-s{stroke:#7a7166} .teal{fill:#0d9488} .teal-s{stroke:#0d9488} .amber{fill:#d97706} .amber-s{stroke:#d97706} .teal-soft{fill:#0d9488;fill-opacity:.14} .amber-soft{fill:#d97706;fill-opacity:.16} .ink-soft{fill:#2b2620;fill-opacity:.06}
+text{font-family:Georgia,'Times New Roman',serif;font-size:15px} .mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px} .label{font-size:13px}
+.none{fill:none}
+@media (prefers-color-scheme: dark){ .ink{fill:#e6dfd0} .ink-s{stroke:#e6dfd0} .muted{fill:#a39a8a} .muted-s{stroke:#a39a8a} .teal,.teal-soft{fill:#4fd1c5} .teal-s{stroke:#4fd1c5} .amber,.amber-soft{fill:#f5b454} .amber-s{stroke:#f5b454} .ink-soft{fill:#e6dfd0} .teal-soft{fill-opacity:.14} .amber-soft{fill-opacity:.16} .ink-soft{fill-opacity:.06} }
+</style>
+<defs>
+<marker id="a-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker>
+<marker id="a-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="teal"/></marker>
+<marker id="a-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="amber"/></marker>
+<marker id="a-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muted"/></marker>
+</defs>
+<text x="175" y="30" class="ink" text-anchor="middle">Dense FFN layer</text>
+<text x="515" y="30" class="ink" text-anchor="middle">MoE layer</text>
+<line x1="345" y1="20" x2="345" y2="270" class="muted-s" stroke-width="1" stroke-dasharray="4 3"/>
+<rect x="50" y="60" width="52" height="28" rx="6" class="ink-soft ink-s" stroke-width="1.5"/>
+<text x="76" y="79" class="ink mono" text-anchor="middle">t1</text>
+<line x1="76" y1="88" x2="76" y2="138" class="ink-s" stroke-width="1.5" marker-end="url(#a-ink)"/>
+<rect x="116" y="60" width="52" height="28" rx="6" class="ink-soft ink-s" stroke-width="1.5"/>
+<text x="142" y="79" class="ink mono" text-anchor="middle">t2</text>
+<line x1="142" y1="88" x2="142" y2="138" class="ink-s" stroke-width="1.5" marker-end="url(#a-ink)"/>
+<rect x="182" y="60" width="52" height="28" rx="6" class="ink-soft ink-s" stroke-width="1.5"/>
+<text x="208" y="79" class="ink mono" text-anchor="middle">t3</text>
+<line x1="208" y1="88" x2="208" y2="138" class="ink-s" stroke-width="1.5" marker-end="url(#a-ink)"/>
+<rect x="248" y="60" width="52" height="28" rx="6" class="ink-soft ink-s" stroke-width="1.5"/>
+<text x="274" y="79" class="ink mono" text-anchor="middle">t4</text>
+<line x1="274" y1="88" x2="274" y2="138" class="ink-s" stroke-width="1.5" marker-end="url(#a-ink)"/>
+<rect x="50" y="140" width="250" height="70" rx="6" class="ink-soft ink-s" stroke-width="1.5"/>
+<text x="175" y="172" class="ink" text-anchor="middle">FFN</text>
+<text x="175" y="192" class="muted label" text-anchor="middle">all parameters</text>
+<text x="175" y="258" class="muted label" text-anchor="middle">every token runs the full FFN</text>
+<rect x="390" y="60" width="52" height="28" rx="6" class="ink-soft ink-s" stroke-width="1.5"/>
+<text x="416" y="79" class="ink mono" text-anchor="middle">t1</text>
+<line x1="416" y1="88" x2="416" y2="116" class="ink-s" stroke-width="1.5" marker-end="url(#a-ink)"/>
+<rect x="456" y="60" width="52" height="28" rx="6" class="ink-soft ink-s" stroke-width="1.5"/>
+<text x="482" y="79" class="ink mono" text-anchor="middle">t2</text>
+<line x1="482" y1="88" x2="482" y2="116" class="ink-s" stroke-width="1.5" marker-end="url(#a-ink)"/>
+<rect x="522" y="60" width="52" height="28" rx="6" class="ink-soft ink-s" stroke-width="1.5"/>
+<text x="548" y="79" class="ink mono" text-anchor="middle">t3</text>
+<line x1="548" y1="88" x2="548" y2="116" class="ink-s" stroke-width="1.5" marker-end="url(#a-ink)"/>
+<rect x="588" y="60" width="52" height="28" rx="6" class="ink-soft ink-s" stroke-width="1.5"/>
+<text x="614" y="79" class="ink mono" text-anchor="middle">t4</text>
+<line x1="614" y1="88" x2="614" y2="116" class="ink-s" stroke-width="1.5" marker-end="url(#a-ink)"/>
+<rect x="390" y="118" width="250" height="32" rx="6" class="teal-soft teal-s" stroke-width="1.5"/>
+<text x="515" y="139" class="ink" text-anchor="middle">router</text>
+<rect x="390" y="190" width="35" height="40" rx="6" class="none muted-s" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="407.5" y="214" class="muted mono" text-anchor="middle">E1</text>
+<rect x="433" y="190" width="35" height="40" rx="6" class="teal-soft teal-s" stroke-width="1.5"/>
+<text x="450.5" y="214" class="teal mono" text-anchor="middle">E2</text>
+<line x1="515" y1="150" x2="450.5" y2="188" class="teal-s" stroke-width="1.5" marker-end="url(#a-teal)"/>
+<rect x="476" y="190" width="35" height="40" rx="6" class="none muted-s" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="493.5" y="214" class="muted mono" text-anchor="middle">E3</text>
+<rect x="519" y="190" width="35" height="40" rx="6" class="none muted-s" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="536.5" y="214" class="muted mono" text-anchor="middle">E4</text>
+<rect x="562" y="190" width="35" height="40" rx="6" class="teal-soft teal-s" stroke-width="1.5"/>
+<text x="579.5" y="214" class="teal mono" text-anchor="middle">E5</text>
+<line x1="515" y1="150" x2="579.5" y2="188" class="teal-s" stroke-width="1.5" marker-end="url(#a-teal)"/>
+<rect x="605" y="190" width="35" height="40" rx="6" class="none muted-s" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="622.5" y="214" class="muted mono" text-anchor="middle">E6</text>
+<text x="515" y="258" class="muted label" text-anchor="middle">each token runs only k of N experts</text>
+</svg>

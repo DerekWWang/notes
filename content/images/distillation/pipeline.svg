@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 214" role="img" aria-label="Minitron pipeline: start from pretrained Llama-3.1-8B, apply structured pruning, recover accuracy by distilling from the original 8B model as teacher, then run a short phase of continued pretraining to get Minitron-4B.">
+<style>
+.ink{fill:#2b2620} .ink-s{stroke:#2b2620} .muted{fill:#7a7166} .muted-s{stroke:#7a7166} .teal{fill:#0d9488} .teal-s{stroke:#0d9488} .amber{fill:#d97706} .amber-s{stroke:#d97706} .teal-soft{fill:#0d9488;fill-opacity:.14} .amber-soft{fill:#d97706;fill-opacity:.16} .ink-soft{fill:#2b2620;fill-opacity:.06}
+text{font-family:Georgia,'Times New Roman',serif;font-size:15px} .mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px} .label{font-size:13px}
+@media (prefers-color-scheme: dark){ .ink{fill:#e6dfd0} .ink-s{stroke:#e6dfd0} .muted{fill:#a39a8a} .muted-s{stroke:#a39a8a} .teal,.teal-soft{fill:#4fd1c5} .teal-s{stroke:#4fd1c5} .amber,.amber-soft{fill:#f5b454} .amber-s{stroke:#f5b454} .ink-soft{fill:#e6dfd0} .teal-soft{fill-opacity:.14} .amber-soft{fill-opacity:.16} .ink-soft{fill-opacity:.06} }
+</style>
+<defs><marker id="pipeline-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L10,5 L0,9 z" class="ink"/></marker><marker id="pipeline-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L10,5 L0,9 z" class="teal"/></marker><marker id="pipeline-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L10,5 L0,9 z" class="amber"/></marker><marker id="pipeline-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L10,5 L0,9 z" class="muted"/></marker></defs>
+<rect x="10" y="98" width="112" height="64" rx="6" class="teal-soft teal-s" stroke-width="1.5"/>
+<text x="66.0" y="124" text-anchor="middle" class="label ink">Llama-3.1-8B</text>
+<text x="66.0" y="144" text-anchor="middle" class="label muted">pretrained</text>
+<rect x="148" y="98" width="112" height="64" rx="6" class="ink-soft ink-s" stroke-width="1.5"/>
+<text x="204.0" y="124" text-anchor="middle" class="label ink">Structured</text>
+<text x="204.0" y="144" text-anchor="middle" class="label muted">pruning</text>
+<rect x="286" y="98" width="112" height="64" rx="6" class="amber-soft amber-s" stroke-width="1.5"/>
+<text x="342.0" y="124" text-anchor="middle" class="label ink">Distillation</text>
+<text x="342.0" y="144" text-anchor="middle" class="label muted">8B as teacher</text>
+<rect x="424" y="98" width="112" height="64" rx="6" class="ink-soft ink-s" stroke-width="1.5"/>
+<text x="480.0" y="124" text-anchor="middle" class="label ink">Continued</text>
+<text x="480.0" y="144" text-anchor="middle" class="label muted">pretraining</text>
+<rect x="562" y="98" width="108" height="64" rx="6" class="amber-soft amber-s" stroke-width="1.5"/>
+<text x="616.0" y="124" text-anchor="middle" class="label ink">Minitron-4B</text>
+<text x="616.0" y="144" text-anchor="middle" class="label muted">smaller model</text>
+<path d="M122,130 L145,130" fill="none" class="ink-s" stroke-width="1.5" marker-end="url(#pipeline-ink)"/>
+<path d="M260,130 L283,130" fill="none" class="ink-s" stroke-width="1.5" marker-end="url(#pipeline-ink)"/>
+<path d="M398,130 L421,130" fill="none" class="ink-s" stroke-width="1.5" marker-end="url(#pipeline-ink)"/>
+<path d="M536,130 L559,130" fill="none" class="ink-s" stroke-width="1.5" marker-end="url(#pipeline-ink)"/>
+<path d="M68,98 C66,40 342,40 342,95" fill="none" class="teal-s" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#pipeline-teal)"/>
+<text x="214" y="50" text-anchor="middle" class="teal label">original model acts as teacher</text>
+<text x="204" y="196" text-anchor="middle" class="muted label">remove less important neurons</text>
+<text x="480" y="196" text-anchor="middle" class="muted label">stabilize the model</text>
+</svg>

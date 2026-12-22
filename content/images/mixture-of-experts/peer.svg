@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 376" role="img" aria-label="Product key expert retrieval: the query is split into two halves, each scored against a small table of sub-keys; the top-k from each table form k times k candidates, which index a pool of n squared tiny experts.">
+<style>
+.ink{fill:#2b2620} .ink-s{stroke:#2b2620} .muted{fill:#7a7166} .muted-s{stroke:#7a7166} .teal{fill:#0d9488} .teal-s{stroke:#0d9488} .amber{fill:#d97706} .amber-s{stroke:#d97706} .teal-soft{fill:#0d9488;fill-opacity:.14} .amber-soft{fill:#d97706;fill-opacity:.16} .ink-soft{fill:#2b2620;fill-opacity:.06}
+text{font-family:Georgia,'Times New Roman',serif;font-size:15px} .mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px} .label{font-size:13px}
+.none{fill:none}
+@media (prefers-color-scheme: dark){ .ink{fill:#e6dfd0} .ink-s{stroke:#e6dfd0} .muted{fill:#a39a8a} .muted-s{stroke:#a39a8a} .teal,.teal-soft{fill:#4fd1c5} .teal-s{stroke:#4fd1c5} .amber,.amber-soft{fill:#f5b454} .amber-s{stroke:#f5b454} .ink-soft{fill:#e6dfd0} .teal-soft{fill-opacity:.14} .amber-soft{fill-opacity:.16} .ink-soft{fill-opacity:.06} }
+</style>
+<defs>
+<marker id="a-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker>
+<marker id="a-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="teal"/></marker>
+<marker id="a-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="amber"/></marker>
+<marker id="a-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muted"/></marker>
+</defs>
+<text x="56" y="206" class="ink label" text-anchor="middle">query q</text>
+<rect x="20" y="160" width="60" height="26" class="teal-soft teal-s" stroke-width="1.5"/>
+<rect x="80" y="160" width="60" height="26" class="teal-soft teal-s" stroke-width="1.5"/>
+<text x="50" y="178" class="teal mono" text-anchor="middle">q1</text>
+<text x="110" y="178" class="teal mono" text-anchor="middle">q2</text>
+<path d="M50,160 V100 H188" class="none ink-s" stroke-width="1.5" marker-end="url(#a-ink)"/>
+<path d="M110,186 V270 H188" class="none ink-s" stroke-width="1.5" marker-end="url(#a-ink)"/>
+<text x="235" y="30" class="muted label" text-anchor="middle">sub-keys for q1</text>
+<rect x="190" y="40" width="90" height="20" class="none muted-s" stroke-width="1"/>
+<text x="235" y="54" class="muted mono" text-anchor="middle">c1</text>
+<rect x="190" y="60" width="90" height="20" class="teal-soft teal-s" stroke-width="1"/>
+<text x="235" y="74" class="teal mono" text-anchor="middle">c2</text>
+<rect x="190" y="80" width="90" height="20" class="none muted-s" stroke-width="1"/>
+<text x="235" y="94" class="muted mono" text-anchor="middle">c3</text>
+<rect x="190" y="100" width="90" height="20" class="none muted-s" stroke-width="1"/>
+<text x="235" y="114" class="muted mono" text-anchor="middle">c4</text>
+<rect x="190" y="120" width="90" height="20" class="teal-soft teal-s" stroke-width="1"/>
+<text x="235" y="134" class="teal mono" text-anchor="middle">c5</text>
+<rect x="190" y="140" width="90" height="20" class="none muted-s" stroke-width="1"/>
+<text x="235" y="154" class="muted mono" text-anchor="middle">c6</text>
+<rect x="190" y="40" width="90" height="120" rx="2" class="none ink-s" stroke-width="1.5"/>
+<text x="235" y="200" class="muted label" text-anchor="middle">sub-keys for q2</text>
+<rect x="190" y="210" width="90" height="20" class="teal-soft teal-s" stroke-width="1"/>
+<text x="235" y="224" class="teal mono" text-anchor="middle">c'1</text>
+<rect x="190" y="230" width="90" height="20" class="none muted-s" stroke-width="1"/>
+<text x="235" y="244" class="muted mono" text-anchor="middle">c'2</text>
+<rect x="190" y="250" width="90" height="20" class="none muted-s" stroke-width="1"/>
+<text x="235" y="264" class="muted mono" text-anchor="middle">c'3</text>
+<rect x="190" y="270" width="90" height="20" class="teal-soft teal-s" stroke-width="1"/>
+<text x="235" y="284" class="teal mono" text-anchor="middle">c'4</text>
+<rect x="190" y="290" width="90" height="20" class="none muted-s" stroke-width="1"/>
+<text x="235" y="304" class="muted mono" text-anchor="middle">c'5</text>
+<rect x="190" y="310" width="90" height="20" class="none muted-s" stroke-width="1"/>
+<text x="235" y="324" class="muted mono" text-anchor="middle">c'6</text>
+<rect x="190" y="210" width="90" height="120" rx="2" class="none ink-s" stroke-width="1.5"/>
+<line x1="280" y1="100" x2="358" y2="168" class="teal-s" stroke-width="1.5" marker-end="url(#a-teal)"/>
+<line x1="280" y1="270" x2="358" y2="204" class="teal-s" stroke-width="1.5" marker-end="url(#a-teal)"/>
+<text x="316" y="116" class="teal label" text-anchor="start">top-k</text>
+<text x="316" y="272" class="teal label" text-anchor="start">top-k</text>
+<text x="420" y="140" class="ink label" text-anchor="middle">k × k candidates</text>
+<rect x="360" y="150" width="60" height="34" class="teal-soft teal-s" stroke-width="1.5"/>
+<text x="390" y="171" class="teal mono" text-anchor="middle">(2,1)</text>
+<rect x="420" y="150" width="60" height="34" class="none teal-s" stroke-width="1.5"/>
+<text x="450" y="171" class="teal mono" text-anchor="middle">(2,4)</text>
+<rect x="360" y="184" width="60" height="34" class="none teal-s" stroke-width="1.5"/>
+<text x="390" y="205" class="teal mono" text-anchor="middle">(5,1)</text>
+<rect x="420" y="184" width="60" height="34" class="teal-soft teal-s" stroke-width="1.5"/>
+<text x="450" y="205" class="teal mono" text-anchor="middle">(5,4)</text>
+<text x="420" y="240" class="muted label" text-anchor="middle">keep top-k</text>
+<line x1="480" y1="184" x2="524" y2="184" class="teal-s" stroke-width="1.5" marker-end="url(#a-teal)"/>
+<text x="588" y="108" class="ink label" text-anchor="middle">expert pool (n² = 36)</text>
+<rect x="530" y="120" width="16" height="16" rx="2" class="ink-soft muted-s" stroke-width="1"/>
+<rect x="550" y="120" width="16" height="16" rx="2" class="ink-soft muted-s" stroke-width="1"/>
+<rect x="570" y="120" width="16" height="16" rx="2" class="ink-soft muted-s" stroke-width="1"/>
+<rect x="590" y="120" width="16" height="16" rx="2" class="ink-soft muted-s" stroke-width="1"/>
+<rect x="610" y="120" width="16" height="16" rx="2" class="ink-soft muted-s" stroke-width="1"/>
+<rect x="630" y="120" width="16" height="16" rx="2" class="ink-soft muted-s" stroke-width="1"/>
+<rect x="530" y="140" width="16" height="16" rx="2" class="teal-soft teal-s" stroke-width="1"/>
+<rect x="550" y="140" width="16" height="16" rx="2" class="ink-soft muted-s" stroke-width="1"/>
+<rect x="570" y="140" width="16" height="16" rx="2" class="ink-soft muted-s" stroke-width="1"/>
+<rect x="590" y="140" width="16" height="16" rx="2" class="none teal-s" stroke-width="1"/>
+<rect x="610" y="140" width="16" height="16" rx="2" class="ink-soft muted-s" stroke-width="1"/>
+<rect x="630" y="140" width="16" height="16" rx="2" class="ink-soft muted-s" stroke-width="1"/>
+<rect x="530" y="160" width="16" height="16" rx="2" class="ink-soft muted-s" stroke-width="1"/>
+<rect x="550" y="160" width="16" height="16" rx="2" class="ink-soft muted-s" stroke-width="1"/>
+<rect x="570" y="160" width="16" height="16" rx="2" class="ink-soft muted-s" stroke-width="1"/>
+<rect x="590" y="160" width="16" height="16" rx="2" class="ink-soft muted-s" stroke-width="1"/>
+<rect x="610" y="160" width="16" height="16" rx="2" class="ink-soft muted-s" stroke-width="1"/>
+<rect x="630" y="160" width="16" height="16" rx="2" class="ink-soft muted-s" stroke-width="1"/>
+<rect x="530" y="180" width="16" height="16" rx="2" class="ink-soft muted-s" stroke-width="1"/>
+<rect x="550" y="180" width="16" height="16" rx="2" class="ink-soft muted-s" stroke-width="1"/>
+<rect x="570" y="180" width="16" height="16" rx="2" class="ink-soft muted-s" stroke-width="1"/>
+<rect x="590" y="180" width="16" height="16" rx="2" class="ink-soft muted-s" stroke-width="1"/>
+<rect x="610" y="180" width="16" height="16" rx="2" class="ink-soft muted-s" stroke-width="1"/>
+<rect x="630" y="180" width="16" height="16" rx="2" class="ink-soft muted-s" stroke-width="1"/>
+<rect x="530" y="200" width="16" height="16" rx="2" class="none teal-s" stroke-width="1"/>
+<rect x="550" y="200" width="16" height="16" rx="2" class="ink-soft muted-s" stroke-width="1"/>
+<rect x="570" y="200" width="16" height="16" rx="2" class="ink-soft muted-s" stroke-width="1"/>
+<rect x="590" y="200" width="16" height="16" rx="2" class="teal-soft teal-s" stroke-width="1"/>
+<rect x="610" y="200" width="16" height="16" rx="2" class="ink-soft muted-s" stroke-width="1"/>
+<rect x="630" y="200" width="16" height="16" rx="2" class="ink-soft muted-s" stroke-width="1"/>
+<rect x="530" y="220" width="16" height="16" rx="2" class="ink-soft muted-s" stroke-width="1"/>
+<rect x="550" y="220" width="16" height="16" rx="2" class="ink-soft muted-s" stroke-width="1"/>
+<rect x="570" y="220" width="16" height="16" rx="2" class="ink-soft muted-s" stroke-width="1"/>
+<rect x="590" y="220" width="16" height="16" rx="2" class="ink-soft muted-s" stroke-width="1"/>
+<rect x="610" y="220" width="16" height="16" rx="2" class="ink-soft muted-s" stroke-width="1"/>
+<rect x="630" y="220" width="16" height="16" rx="2" class="ink-soft muted-s" stroke-width="1"/>
+<text x="588" y="256" class="muted label" text-anchor="middle">tiny experts</text>
+<text x="340" y="362" class="muted label" text-anchor="middle">score 2n sub-keys instead of n² experts</text>
+</svg>

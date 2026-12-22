@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 340" role="img" aria-label="Two sparsity axes: MoE conditional computation routes a hidden state to a few experts, while Engram conditional memory hashes an n-gram such as on the other hand into a large embedding table and fuses the retrieved row into the hidden state.">
+<style>
+.ink{fill:#2b2620} .ink-s{stroke:#2b2620} .muted{fill:#7a7166} .muted-s{stroke:#7a7166} .teal{fill:#0d9488} .teal-s{stroke:#0d9488} .amber{fill:#d97706} .amber-s{stroke:#d97706} .teal-soft{fill:#0d9488;fill-opacity:.14} .amber-soft{fill:#d97706;fill-opacity:.16} .ink-soft{fill:#2b2620;fill-opacity:.06}
+text{font-family:Georgia,'Times New Roman',serif;font-size:15px} .mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px} .label{font-size:13px}
+.none{fill:none}
+@media (prefers-color-scheme: dark){ .ink{fill:#e6dfd0} .ink-s{stroke:#e6dfd0} .muted{fill:#a39a8a} .muted-s{stroke:#a39a8a} .teal,.teal-soft{fill:#4fd1c5} .teal-s{stroke:#4fd1c5} .amber,.amber-soft{fill:#f5b454} .amber-s{stroke:#f5b454} .ink-soft{fill:#e6dfd0} .teal-soft{fill-opacity:.14} .amber-soft{fill-opacity:.16} .ink-soft{fill-opacity:.06} }
+</style>
+<defs>
+<marker id="a-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker>
+<marker id="a-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="teal"/></marker>
+<marker id="a-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="amber"/></marker>
+<marker id="a-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muted"/></marker>
+</defs>
+<line x1="340" y1="14" x2="340" y2="340" class="muted-s" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="170" y="30" class="ink" text-anchor="middle">Conditional computation</text>
+<text x="170" y="50" class="muted label" text-anchor="middle">MoE: route to experts</text>
+<rect x="110" y="76" width="120" height="28" rx="6" class="ink-soft ink-s" stroke-width="1.5"/>
+<text x="170" y="95" class="ink label" text-anchor="middle">hidden state</text>
+<line x1="170" y1="104" x2="170" y2="128" class="ink-s" stroke-width="1.5" marker-end="url(#a-ink)"/>
+<rect x="120" y="130" width="100" height="30" rx="6" class="teal-soft teal-s" stroke-width="1.5"/>
+<text x="170" y="150" class="ink" text-anchor="middle">router</text>
+<rect x="37" y="200" width="36" height="36" rx="6" class="none muted-s" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="55" y="222" class="muted mono" text-anchor="middle">E1</text>
+<rect x="83" y="200" width="36" height="36" rx="6" class="teal-soft teal-s" stroke-width="1.5"/>
+<text x="101" y="222" class="teal mono" text-anchor="middle">E2</text>
+<line x1="170" y1="160" x2="101" y2="198" class="teal-s" stroke-width="1.5" marker-end="url(#a-teal)"/>
+<rect x="129" y="200" width="36" height="36" rx="6" class="none muted-s" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="147" y="222" class="muted mono" text-anchor="middle">E3</text>
+<rect x="175" y="200" width="36" height="36" rx="6" class="none muted-s" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="193" y="222" class="muted mono" text-anchor="middle">E4</text>
+<rect x="221" y="200" width="36" height="36" rx="6" class="teal-soft teal-s" stroke-width="1.5"/>
+<text x="239" y="222" class="teal mono" text-anchor="middle">E5</text>
+<line x1="170" y1="160" x2="239" y2="198" class="teal-s" stroke-width="1.5" marker-end="url(#a-teal)"/>
+<rect x="267" y="200" width="36" height="36" rx="6" class="none muted-s" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="285" y="222" class="muted mono" text-anchor="middle">E6</text>
+<text x="170" y="268" class="muted label" text-anchor="middle">a few experts compute</text>
+<text x="170" y="326" class="teal label" text-anchor="middle">which parameters compute</text>
+<text x="510" y="30" class="ink" text-anchor="middle">Conditional memory</text>
+<text x="510" y="50" class="muted label" text-anchor="middle">Engram: hashed n-gram lookup</text>
+<rect x="370" y="72" width="140" height="28" rx="6" class="ink-soft ink-s" stroke-width="1.5"/>
+<text x="440" y="90" class="ink mono" text-anchor="middle">on the other hand</text>
+<line x1="440" y1="100" x2="440" y2="122" class="ink-s" stroke-width="1.5" marker-end="url(#a-ink)"/>
+<rect x="400" y="124" width="80" height="28" rx="6" class="ink-soft ink-s" stroke-width="1.5"/>
+<text x="440" y="143" class="ink label" text-anchor="middle">hash</text>
+<line x1="440" y1="152" x2="440" y2="174" class="ink-s" stroke-width="1.5" marker-end="url(#a-ink)"/>
+<rect x="400" y="176" width="80" height="10" class="ink-soft muted-s" stroke-width="0.5"/>
+<rect x="400" y="186" width="80" height="10" class="ink-soft muted-s" stroke-width="0.5"/>
+<rect x="400" y="196" width="80" height="10" class="ink-soft muted-s" stroke-width="0.5"/>
+<rect x="400" y="206" width="80" height="10" class="ink-soft muted-s" stroke-width="0.5"/>
+<rect x="400" y="216" width="80" height="10" class="teal-soft teal-s" stroke-width="1.5"/>
+<rect x="400" y="226" width="80" height="10" class="ink-soft muted-s" stroke-width="0.5"/>
+<rect x="400" y="236" width="80" height="10" class="ink-soft muted-s" stroke-width="0.5"/>
+<rect x="400" y="246" width="80" height="10" class="ink-soft muted-s" stroke-width="0.5"/>
+<rect x="400" y="256" width="80" height="10" class="ink-soft muted-s" stroke-width="0.5"/>
+<rect x="400" y="266" width="80" height="10" class="ink-soft muted-s" stroke-width="0.5"/>
+<rect x="400" y="176" width="80" height="100" class="none ink-s" stroke-width="1.5"/>
+<text x="440" y="296" class="muted label" text-anchor="middle">embedding table</text>
+<line x1="482" y1="221" x2="566" y2="221" class="teal-s" stroke-width="1.5" marker-end="url(#a-teal)"/>
+<text x="522" y="212" class="teal label" text-anchor="middle">lookup</text>
+<rect x="525" y="124" width="110" height="28" rx="6" class="ink-soft ink-s" stroke-width="1.5"/>
+<text x="580" y="143" class="ink label" text-anchor="middle">hidden state</text>
+<line x1="580" y1="152" x2="580" y2="207" class="ink-s" stroke-width="1.5" marker-end="url(#a-ink)"/>
+<circle cx="580" cy="221" r="12" class="none ink-s" stroke-width="1.5"/>
+<line x1="574" y1="221" x2="586" y2="221" class="ink-s" stroke-width="1.5"/>
+<line x1="580" y1="215" x2="580" y2="227" class="ink-s" stroke-width="1.5"/>
+<line x1="580" y1="233" x2="580" y2="260" class="ink-s" stroke-width="1.5" marker-end="url(#a-ink)"/>
+<text x="580" y="278" class="ink label" text-anchor="middle">fused into h</text>
+<text x="510" y="326" class="teal label" text-anchor="middle">which representations are retrieved</text>
+</svg>

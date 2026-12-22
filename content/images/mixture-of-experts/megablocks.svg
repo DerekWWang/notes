@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 346" role="img" aria-label="Left: fixed expert capacity of 3 pads an underused expert and drops overflow tokens from an overloaded one. Right: MegaBlocks groups tokens by expert into a block-sparse matrix with variable-sized blocks, so nothing is padded or dropped.">
+<style>
+.ink{fill:#2b2620} .ink-s{stroke:#2b2620} .muted{fill:#7a7166} .muted-s{stroke:#7a7166} .teal{fill:#0d9488} .teal-s{stroke:#0d9488} .amber{fill:#d97706} .amber-s{stroke:#d97706} .teal-soft{fill:#0d9488;fill-opacity:.14} .amber-soft{fill:#d97706;fill-opacity:.16} .ink-soft{fill:#2b2620;fill-opacity:.06}
+text{font-family:Georgia,'Times New Roman',serif;font-size:15px} .mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px} .label{font-size:13px}
+.none{fill:none}
+@media (prefers-color-scheme: dark){ .ink{fill:#e6dfd0} .ink-s{stroke:#e6dfd0} .muted{fill:#a39a8a} .muted-s{stroke:#a39a8a} .teal,.teal-soft{fill:#4fd1c5} .teal-s{stroke:#4fd1c5} .amber,.amber-soft{fill:#f5b454} .amber-s{stroke:#f5b454} .ink-soft{fill:#e6dfd0} .teal-soft{fill-opacity:.14} .amber-soft{fill-opacity:.16} .ink-soft{fill-opacity:.06} }
+</style>
+<defs>
+<marker id="a-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker>
+<marker id="a-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="teal"/></marker>
+<marker id="a-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="amber"/></marker>
+<marker id="a-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muted"/></marker>
+</defs>
+<text x="170" y="28" class="ink" text-anchor="middle">Fixed capacity per expert</text>
+<text x="510" y="28" class="ink" text-anchor="middle">Block-sparse (MegaBlocks)</text>
+<line x1="340" y1="14" x2="340" y2="330" class="muted-s" stroke-width="1" stroke-dasharray="4 3"/>
+<rect x="45" y="60" width="70" height="30" rx="6" class="teal-soft teal-s" stroke-width="1.5"/>
+<text x="80" y="80" class="teal mono" text-anchor="middle">E1</text>
+<rect x="50" y="104" width="60" height="24" rx="6" class="teal-soft teal-s" stroke-width="1.5"/>
+<text x="80" y="120" class="teal mono" text-anchor="middle">t1</text>
+<rect x="50" y="134" width="60" height="24" rx="6" class="teal-soft teal-s" stroke-width="1.5"/>
+<text x="80" y="150" class="teal mono" text-anchor="middle">t4</text>
+<rect x="50" y="164" width="60" height="24" rx="6" class="teal-soft teal-s" stroke-width="1.5"/>
+<text x="80" y="180" class="teal mono" text-anchor="middle">t6</text>
+<rect x="50" y="206" width="60" height="24" rx="6" class="amber-soft amber-s" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="80" y="222" class="amber mono" text-anchor="middle">t8</text>
+<rect x="50" y="236" width="60" height="24" rx="6" class="amber-soft amber-s" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="80" y="252" class="amber mono" text-anchor="middle">t9</text>
+<rect x="135" y="60" width="70" height="30" rx="6" class="teal-soft teal-s" stroke-width="1.5"/>
+<text x="170" y="80" class="teal mono" text-anchor="middle">E2</text>
+<rect x="140" y="104" width="60" height="24" rx="6" class="teal-soft teal-s" stroke-width="1.5"/>
+<text x="170" y="120" class="teal mono" text-anchor="middle">t2</text>
+<rect x="140" y="134" width="60" height="24" rx="6" class="amber-soft amber-s" stroke-width="1.5"/>
+<text x="170" y="150" class="amber mono" text-anchor="middle">pad</text>
+<rect x="140" y="164" width="60" height="24" rx="6" class="amber-soft amber-s" stroke-width="1.5"/>
+<text x="170" y="180" class="amber mono" text-anchor="middle">pad</text>
+<rect x="225" y="60" width="70" height="30" rx="6" class="teal-soft teal-s" stroke-width="1.5"/>
+<text x="260" y="80" class="teal mono" text-anchor="middle">E3</text>
+<rect x="230" y="104" width="60" height="24" rx="6" class="teal-soft teal-s" stroke-width="1.5"/>
+<text x="260" y="120" class="teal mono" text-anchor="middle">t3</text>
+<rect x="230" y="134" width="60" height="24" rx="6" class="teal-soft teal-s" stroke-width="1.5"/>
+<text x="260" y="150" class="teal mono" text-anchor="middle">t5</text>
+<rect x="230" y="164" width="60" height="24" rx="6" class="teal-soft teal-s" stroke-width="1.5"/>
+<text x="260" y="180" class="teal mono" text-anchor="middle">t7</text>
+<line x1="30" y1="196" x2="310" y2="196" class="muted-s" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="310" y="216" class="muted label" text-anchor="end">capacity = 3</text>
+<text x="80" y="282" class="amber label" text-anchor="middle">dropped</text>
+<text x="170" y="314" class="muted label" text-anchor="middle">padding wastes compute,</text>
+<text x="170" y="332" class="muted label" text-anchor="middle">dropping loses training signal</text>
+<text x="432" y="85" class="ink mono" text-anchor="end">t1</text>
+<text x="432" y="107" class="ink mono" text-anchor="end">t4</text>
+<text x="432" y="129" class="ink mono" text-anchor="end">t6</text>
+<text x="432" y="151" class="ink mono" text-anchor="end">t8</text>
+<text x="432" y="173" class="ink mono" text-anchor="end">t9</text>
+<text x="432" y="195" class="ink mono" text-anchor="end">t2</text>
+<text x="432" y="217" class="ink mono" text-anchor="end">t3</text>
+<text x="432" y="239" class="ink mono" text-anchor="end">t5</text>
+<text x="432" y="261" class="ink mono" text-anchor="end">t7</text>
+<text x="470.0" y="60" class="teal mono" text-anchor="middle">E1</text>
+<text x="530.0" y="60" class="teal mono" text-anchor="middle">E2</text>
+<text x="590.0" y="60" class="teal mono" text-anchor="middle">E3</text>
+<rect x="440" y="70" width="60" height="110" class="teal-soft teal-s" stroke-width="1.5"/>
+<rect x="500" y="180" width="60" height="22" class="teal-soft teal-s" stroke-width="1.5"/>
+<rect x="560" y="202" width="60" height="66" class="teal-soft teal-s" stroke-width="1.5"/>
+<line x1="440" y1="92" x2="620" y2="92" class="muted-s" stroke-width="0.5"/>
+<line x1="440" y1="114" x2="620" y2="114" class="muted-s" stroke-width="0.5"/>
+<line x1="440" y1="136" x2="620" y2="136" class="muted-s" stroke-width="0.5"/>
+<line x1="440" y1="158" x2="620" y2="158" class="muted-s" stroke-width="0.5"/>
+<line x1="440" y1="180" x2="620" y2="180" class="muted-s" stroke-width="0.5"/>
+<line x1="440" y1="202" x2="620" y2="202" class="muted-s" stroke-width="0.5"/>
+<line x1="440" y1="224" x2="620" y2="224" class="muted-s" stroke-width="0.5"/>
+<line x1="440" y1="246" x2="620" y2="246" class="muted-s" stroke-width="0.5"/>
+<line x1="500" y1="70" x2="500" y2="268" class="muted-s" stroke-width="0.5"/>
+<line x1="560" y1="70" x2="560" y2="268" class="muted-s" stroke-width="0.5"/>
+<rect x="440" y="70" width="180" height="198" class="none ink-s" stroke-width="1.5"/>
+<text x="530.0" y="290" class="muted label" text-anchor="middle">tokens grouped by expert</text>
+<text x="510" y="314" class="muted label" text-anchor="middle">variable-sized blocks per expert:</text>
+<text x="510" y="332" class="teal label" text-anchor="middle">no padding, no dropped tokens</text>
+</svg>

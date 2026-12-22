@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 330" role="img" aria-label="Top-2 routing sends each token to two experts. Switch top-1 routing sends each token to one expert with a fixed capacity of 2 slots; a third token routed to a full expert overflows and is dropped.">
+<style>
+.ink{fill:#2b2620} .ink-s{stroke:#2b2620} .muted{fill:#7a7166} .muted-s{stroke:#7a7166} .teal{fill:#0d9488} .teal-s{stroke:#0d9488} .amber{fill:#d97706} .amber-s{stroke:#d97706} .teal-soft{fill:#0d9488;fill-opacity:.14} .amber-soft{fill:#d97706;fill-opacity:.16} .ink-soft{fill:#2b2620;fill-opacity:.06}
+text{font-family:Georgia,'Times New Roman',serif;font-size:15px} .mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px} .label{font-size:13px}
+.none{fill:none}
+@media (prefers-color-scheme: dark){ .ink{fill:#e6dfd0} .ink-s{stroke:#e6dfd0} .muted{fill:#a39a8a} .muted-s{stroke:#a39a8a} .teal,.teal-soft{fill:#4fd1c5} .teal-s{stroke:#4fd1c5} .amber,.amber-soft{fill:#f5b454} .amber-s{stroke:#f5b454} .ink-soft{fill:#e6dfd0} .teal-soft{fill-opacity:.14} .amber-soft{fill-opacity:.16} .ink-soft{fill-opacity:.06} }
+</style>
+<defs>
+<marker id="a-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker>
+<marker id="a-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="teal"/></marker>
+<marker id="a-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="amber"/></marker>
+<marker id="a-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muted"/></marker>
+</defs>
+<text x="170" y="30" class="ink" text-anchor="middle">Top-2 routing (GShard)</text>
+<text x="510" y="30" class="ink" text-anchor="middle">Top-1 routing (Switch)</text>
+<line x1="340" y1="20" x2="340" y2="320" class="muted-s" stroke-width="1" stroke-dasharray="4 3"/>
+<rect x="58" y="60" width="44" height="26" rx="6" class="ink-soft ink-s" stroke-width="1.5"/>
+<text x="80" y="78" class="ink mono" text-anchor="middle">t1</text>
+<rect x="118" y="60" width="44" height="26" rx="6" class="ink-soft ink-s" stroke-width="1.5"/>
+<text x="140" y="78" class="ink mono" text-anchor="middle">t2</text>
+<rect x="178" y="60" width="44" height="26" rx="6" class="ink-soft ink-s" stroke-width="1.5"/>
+<text x="200" y="78" class="ink mono" text-anchor="middle">t3</text>
+<rect x="238" y="60" width="44" height="26" rx="6" class="ink-soft ink-s" stroke-width="1.5"/>
+<text x="260" y="78" class="ink mono" text-anchor="middle">t4</text>
+<rect x="50" y="150" width="56" height="34" rx="6" class="teal-soft teal-s" stroke-width="1.5"/>
+<text x="78" y="172" class="teal mono" text-anchor="middle">E1</text>
+<rect x="114" y="150" width="56" height="34" rx="6" class="teal-soft teal-s" stroke-width="1.5"/>
+<text x="142" y="172" class="teal mono" text-anchor="middle">E2</text>
+<rect x="178" y="150" width="56" height="34" rx="6" class="teal-soft teal-s" stroke-width="1.5"/>
+<text x="206" y="172" class="teal mono" text-anchor="middle">E3</text>
+<rect x="242" y="150" width="56" height="34" rx="6" class="teal-soft teal-s" stroke-width="1.5"/>
+<text x="270" y="172" class="teal mono" text-anchor="middle">E4</text>
+<line x1="80" y1="86" x2="78" y2="148" class="teal-s" stroke-width="1.5" marker-end="url(#a-teal)"/>
+<line x1="80" y1="86" x2="142" y2="148" class="teal-s" stroke-width="1.5" marker-end="url(#a-teal)"/>
+<line x1="140" y1="86" x2="78" y2="148" class="teal-s" stroke-width="1.5" marker-end="url(#a-teal)"/>
+<line x1="140" y1="86" x2="206" y2="148" class="teal-s" stroke-width="1.5" marker-end="url(#a-teal)"/>
+<line x1="200" y1="86" x2="142" y2="148" class="teal-s" stroke-width="1.5" marker-end="url(#a-teal)"/>
+<line x1="200" y1="86" x2="270" y2="148" class="teal-s" stroke-width="1.5" marker-end="url(#a-teal)"/>
+<line x1="260" y1="86" x2="206" y2="148" class="teal-s" stroke-width="1.5" marker-end="url(#a-teal)"/>
+<line x1="260" y1="86" x2="270" y2="148" class="teal-s" stroke-width="1.5" marker-end="url(#a-teal)"/>
+<text x="170" y="222" class="muted label" text-anchor="middle">each token is dispatched</text>
+<text x="170" y="240" class="muted label" text-anchor="middle">to 2 experts</text>
+<text x="170" y="300" class="muted label" text-anchor="middle">8 expert calls for 4 tokens</text>
+<rect x="365" y="60" width="40" height="26" rx="6" class="ink-soft ink-s" stroke-width="1.5"/>
+<text x="385" y="78" class="ink mono" text-anchor="middle">t1</text>
+<rect x="415" y="60" width="40" height="26" rx="6" class="ink-soft ink-s" stroke-width="1.5"/>
+<text x="435" y="78" class="ink mono" text-anchor="middle">t2</text>
+<rect x="465" y="60" width="40" height="26" rx="6" class="ink-soft ink-s" stroke-width="1.5"/>
+<text x="485" y="78" class="ink mono" text-anchor="middle">t3</text>
+<rect x="515" y="60" width="40" height="26" rx="6" class="ink-soft ink-s" stroke-width="1.5"/>
+<text x="535" y="78" class="ink mono" text-anchor="middle">t4</text>
+<rect x="565" y="60" width="40" height="26" rx="6" class="ink-soft ink-s" stroke-width="1.5"/>
+<text x="585" y="78" class="ink mono" text-anchor="middle">t5</text>
+<rect x="615" y="60" width="40" height="26" rx="6" class="ink-soft ink-s" stroke-width="1.5"/>
+<text x="635" y="78" class="ink mono" text-anchor="middle">t6</text>
+<rect x="365" y="150" width="80" height="34" rx="6" class="teal-soft teal-s" stroke-width="1.5"/>
+<text x="405" y="172" class="teal mono" text-anchor="middle">E1</text>
+<rect x="470" y="150" width="80" height="34" rx="6" class="teal-soft teal-s" stroke-width="1.5"/>
+<text x="510" y="172" class="teal mono" text-anchor="middle">E2</text>
+<rect x="575" y="150" width="80" height="34" rx="6" class="teal-soft teal-s" stroke-width="1.5"/>
+<text x="615" y="172" class="teal mono" text-anchor="middle">E3</text>
+<line x1="385" y1="86" x2="397" y2="148" class="teal-s" stroke-width="1.5" marker-end="url(#a-teal)"/>
+<line x1="435" y1="86" x2="506" y2="148" class="teal-s" stroke-width="1.5" marker-end="url(#a-teal)"/>
+<line x1="485" y1="86" x2="405" y2="148" class="teal-s" stroke-width="1.5" marker-end="url(#a-teal)"/>
+<line x1="535" y1="86" x2="419" y2="148" class="amber-s" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#a-amber)"/>
+<line x1="585" y1="86" x2="623" y2="148" class="teal-s" stroke-width="1.5" marker-end="url(#a-teal)"/>
+<line x1="635" y1="86" x2="522" y2="148" class="teal-s" stroke-width="1.5" marker-end="url(#a-teal)"/>
+<rect x="375" y="196" width="60" height="22" rx="6" class="teal-soft teal-s" stroke-width="1.5"/>
+<text x="405" y="211" class="teal mono" text-anchor="middle">t1</text>
+<rect x="375" y="224" width="60" height="22" rx="6" class="teal-soft teal-s" stroke-width="1.5"/>
+<text x="405" y="239" class="teal mono" text-anchor="middle">t3</text>
+<rect x="480" y="196" width="60" height="22" rx="6" class="teal-soft teal-s" stroke-width="1.5"/>
+<text x="510" y="211" class="teal mono" text-anchor="middle">t2</text>
+<rect x="480" y="224" width="60" height="22" rx="6" class="teal-soft teal-s" stroke-width="1.5"/>
+<text x="510" y="239" class="teal mono" text-anchor="middle">t6</text>
+<rect x="585" y="196" width="60" height="22" rx="6" class="teal-soft teal-s" stroke-width="1.5"/>
+<text x="615" y="211" class="teal mono" text-anchor="middle">t5</text>
+<rect x="585" y="224" width="60" height="22" rx="6" class="none muted-s" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="615" y="239" class="muted mono" text-anchor="middle">empty</text>
+<rect x="365" y="262" width="80" height="24" rx="6" class="amber-soft amber-s" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="405" y="278" class="amber mono" text-anchor="middle">t4 dropped</text>
+<text x="560" y="274" class="muted label" text-anchor="middle">capacity = 2 per expert</text>
+<text x="510" y="310" class="muted label" text-anchor="middle">1 expert call per token; overflow is dropped</text>
+</svg>

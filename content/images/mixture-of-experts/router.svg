@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 340" role="img" aria-label="A gating network maps the token hidden state to softmax scores over 8 experts; the top 2 experts are selected and their outputs are combined as a weighted sum.">
+<style>
+.ink{fill:#2b2620} .ink-s{stroke:#2b2620} .muted{fill:#7a7166} .muted-s{stroke:#7a7166} .teal{fill:#0d9488} .teal-s{stroke:#0d9488} .amber{fill:#d97706} .amber-s{stroke:#d97706} .teal-soft{fill:#0d9488;fill-opacity:.14} .amber-soft{fill:#d97706;fill-opacity:.16} .ink-soft{fill:#2b2620;fill-opacity:.06}
+text{font-family:Georgia,'Times New Roman',serif;font-size:15px} .mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px} .label{font-size:13px}
+.none{fill:none}
+@media (prefers-color-scheme: dark){ .ink{fill:#e6dfd0} .ink-s{stroke:#e6dfd0} .muted{fill:#a39a8a} .muted-s{stroke:#a39a8a} .teal,.teal-soft{fill:#4fd1c5} .teal-s{stroke:#4fd1c5} .amber,.amber-soft{fill:#f5b454} .amber-s{stroke:#f5b454} .ink-soft{fill:#e6dfd0} .teal-soft{fill-opacity:.14} .amber-soft{fill-opacity:.16} .ink-soft{fill-opacity:.06} }
+</style>
+<defs>
+<marker id="a-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker>
+<marker id="a-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="teal"/></marker>
+<marker id="a-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="amber"/></marker>
+<marker id="a-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muted"/></marker>
+</defs>
+<text x="64" y="138" class="muted label" text-anchor="middle">token</text>
+<text x="64" y="154" class="muted label" text-anchor="middle">hidden state</text>
+<rect x="24" y="161" width="80" height="36" rx="6" class="ink-soft ink-s" stroke-width="1.5"/>
+<text x="64" y="184" class="ink mono" text-anchor="middle">h</text>
+<line x1="104" y1="179" x2="148" y2="179" class="ink-s" stroke-width="1.5" marker-end="url(#a-ink)"/>
+<rect x="150" y="149" width="110" height="60" rx="6" class="teal-soft teal-s" stroke-width="1.5"/>
+<text x="205" y="174" class="ink" text-anchor="middle">gate</text>
+<text x="205" y="195" class="ink mono" text-anchor="middle">softmax(Wh)</text>
+<line x1="260" y1="179" x2="286" y2="179" class="ink-s" stroke-width="1.5" marker-end="url(#a-ink)"/>
+<text x="370" y="40" class="muted label" text-anchor="middle">score per expert</text>
+<text x="312" y="71" class="muted mono" text-anchor="end">E1</text>
+<rect x="320" y="58" width="18.0" height="18" rx="3" class="ink-soft muted-s" stroke-width="1.5"/>
+<text x="344.0" y="71" class="muted mono" text-anchor="start">0.05</text>
+<text x="312" y="103" class="muted mono" text-anchor="end">E2</text>
+<rect x="320" y="90" width="28.8" height="18" rx="3" class="ink-soft muted-s" stroke-width="1.5"/>
+<text x="354.8" y="103" class="muted mono" text-anchor="start">0.08</text>
+<text x="312" y="135" class="teal mono" text-anchor="end">E3</text>
+<rect x="320" y="122" width="111.6" height="18" rx="3" class="teal-soft teal-s" stroke-width="1.5"/>
+<text x="437.6" y="135" class="teal mono" text-anchor="start">0.31</text>
+<text x="312" y="167" class="muted mono" text-anchor="end">E4</text>
+<rect x="320" y="154" width="21.6" height="18" rx="3" class="ink-soft muted-s" stroke-width="1.5"/>
+<text x="347.6" y="167" class="muted mono" text-anchor="start">0.06</text>
+<text x="312" y="199" class="muted mono" text-anchor="end">E5</text>
+<rect x="320" y="186" width="14.4" height="18" rx="3" class="ink-soft muted-s" stroke-width="1.5"/>
+<text x="340.4" y="199" class="muted mono" text-anchor="start">0.04</text>
+<text x="312" y="231" class="teal mono" text-anchor="end">E6</text>
+<rect x="320" y="218" width="97.2" height="18" rx="3" class="teal-soft teal-s" stroke-width="1.5"/>
+<text x="423.2" y="231" class="teal mono" text-anchor="start">0.27</text>
+<text x="312" y="263" class="muted mono" text-anchor="end">E7</text>
+<rect x="320" y="250" width="36.0" height="18" rx="3" class="ink-soft muted-s" stroke-width="1.5"/>
+<text x="362.0" y="263" class="muted mono" text-anchor="start">0.10</text>
+<text x="312" y="295" class="muted mono" text-anchor="end">E8</text>
+<rect x="320" y="282" width="32.4" height="18" rx="3" class="ink-soft muted-s" stroke-width="1.5"/>
+<text x="358.4" y="295" class="muted mono" text-anchor="start">0.09</text>
+<text x="530" y="104" class="teal label" text-anchor="middle">top-k = 2</text>
+<line x1="470" y1="131" x2="498" y2="131" class="teal-s" stroke-width="1.5" marker-end="url(#a-teal)"/>
+<rect x="500" y="114" width="60" height="34" rx="6" class="teal-soft teal-s" stroke-width="1.5"/>
+<text x="530" y="135" class="teal mono" text-anchor="middle">E3(h)</text>
+<line x1="470" y1="227" x2="498" y2="227" class="teal-s" stroke-width="1.5" marker-end="url(#a-teal)"/>
+<rect x="500" y="210" width="60" height="34" rx="6" class="teal-soft teal-s" stroke-width="1.5"/>
+<text x="530" y="231" class="teal mono" text-anchor="middle">E6(h)</text>
+<circle cx="610" cy="179" r="18" class="none teal-s" stroke-width="1.5"/>
+<text x="610" y="185" class="teal" text-anchor="middle">Σ</text>
+<line x1="560" y1="131" x2="597" y2="166" class="teal-s" stroke-width="1.5" marker-end="url(#a-teal)"/>
+<line x1="560" y1="227" x2="597" y2="192" class="teal-s" stroke-width="1.5" marker-end="url(#a-teal)"/>
+<text x="586" y="140" class="teal mono" text-anchor="start">g3</text>
+<text x="586" y="226" class="teal mono" text-anchor="start">g6</text>
+<line x1="628" y1="179" x2="656" y2="179" class="teal-s" stroke-width="1.5" marker-end="url(#a-teal)"/>
+<text x="668" y="184" class="ink mono" text-anchor="middle">y</text>
+<text x="530" y="300" class="muted label" text-anchor="middle">other experts are skipped</text>
+<text x="530" y="326" class="ink mono" text-anchor="middle">y = g3·E3(h) + g6·E6(h)</text>
+</svg>

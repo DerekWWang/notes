@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 332" role="img" aria-label="The same input goes to a large frozen teacher and a small student. Both produce probability distributions, and a match loss between them updates only the student.">
+<style>
+.ink{fill:#2b2620} .ink-s{stroke:#2b2620} .muted{fill:#7a7166} .muted-s{stroke:#7a7166} .teal{fill:#0d9488} .teal-s{stroke:#0d9488} .amber{fill:#d97706} .amber-s{stroke:#d97706} .teal-soft{fill:#0d9488;fill-opacity:.14} .amber-soft{fill:#d97706;fill-opacity:.16} .ink-soft{fill:#2b2620;fill-opacity:.06}
+text{font-family:Georgia,'Times New Roman',serif;font-size:15px} .mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px} .label{font-size:13px}
+@media (prefers-color-scheme: dark){ .ink{fill:#e6dfd0} .ink-s{stroke:#e6dfd0} .muted{fill:#a39a8a} .muted-s{stroke:#a39a8a} .teal,.teal-soft{fill:#4fd1c5} .teal-s{stroke:#4fd1c5} .amber,.amber-soft{fill:#f5b454} .amber-s{stroke:#f5b454} .ink-soft{fill:#e6dfd0} .teal-soft{fill-opacity:.14} .amber-soft{fill-opacity:.16} .ink-soft{fill-opacity:.06} }
+</style>
+<defs><marker id="teacher-student-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L10,5 L0,9 z" class="ink"/></marker><marker id="teacher-student-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L10,5 L0,9 z" class="teal"/></marker><marker id="teacher-student-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L10,5 L0,9 z" class="amber"/></marker><marker id="teacher-student-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L10,5 L0,9 z" class="muted"/></marker></defs>
+<rect x="20" y="132" width="100" height="56" rx="6" class="ink-soft ink-s" stroke-width="1.5"/>
+<text x="70" y="158" text-anchor="middle" class="ink">Input</text>
+<text x="70" y="176" text-anchor="middle" class="muted label">same x</text>
+<rect x="170" y="40" width="180" height="96" rx="6" class="teal-soft teal-s" stroke-width="1.5"/>
+<text x="260" y="84" text-anchor="middle" class="ink">Teacher</text>
+<text x="260" y="106" text-anchor="middle" class="muted label">large, frozen</text>
+<rect x="200" y="210" width="120" height="60" rx="6" class="amber-soft amber-s" stroke-width="1.5"/>
+<text x="260" y="236" text-anchor="middle" class="ink">Student</text>
+<text x="260" y="256" text-anchor="middle" class="muted label">small, trained</text>
+<path d="M120,150 L168,104" fill="none" class="ink-s" stroke-width="1.5" marker-end="url(#teacher-student-ink)"/>
+<path d="M120,172 L198,226" fill="none" class="ink-s" stroke-width="1.5" marker-end="url(#teacher-student-ink)"/>
+<path d="M350,88 L398,88" fill="none" class="ink-s" stroke-width="1.5" marker-end="url(#teacher-student-ink)"/>
+<path d="M320,240 L398,240" fill="none" class="ink-s" stroke-width="1.5" marker-end="url(#teacher-student-ink)"/>
+<rect x="412" y="72.0" width="20" height="48.0" class="teal"/>
+<rect x="412" y="230.0" width="20" height="32.0" class="amber"/>
+<rect x="442" y="102.4" width="20" height="17.6" class="teal"/>
+<rect x="442" y="238.0" width="20" height="24.0" class="amber"/>
+<rect x="472" y="110.4" width="20" height="9.6" class="teal"/>
+<rect x="472" y="246.0" width="20" height="16.0" class="amber"/>
+<rect x="502" y="115.2" width="20" height="4.8" class="teal"/>
+<rect x="502" y="254.0" width="20" height="8.0" class="amber"/>
+<line x1="404" y1="120" x2="540" y2="120" class="muted-s" stroke-width="1"/>
+<line x1="404" y1="262" x2="540" y2="262" class="muted-s" stroke-width="1"/>
+<text x="472" y="140" text-anchor="middle" class="muted label">teacher probabilities</text>
+<text x="472" y="282" text-anchor="middle" class="muted label">student probabilities</text>
+<rect x="568" y="150" width="98" height="42" rx="6" class="ink-soft ink-s" stroke-width="1.5"/>
+<text x="617" y="176" text-anchor="middle" class="ink">match loss</text>
+<path d="M545,96 L608,146" fill="none" class="ink-s" stroke-width="1.5" marker-end="url(#teacher-student-ink)"/>
+<path d="M545,244 L608,196" fill="none" class="ink-s" stroke-width="1.5" marker-end="url(#teacher-student-ink)"/>
+<path d="M640,192 L640,304 L260,304 L260,274" fill="none" class="amber-s" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#teacher-student-amber)"/>
+<text x="450" y="320" text-anchor="middle" class="muted label">gradient updates only the student</text>
+</svg>

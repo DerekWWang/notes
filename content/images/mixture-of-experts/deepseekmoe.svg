@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 320" role="img" aria-label="DeepSeekMoE in three steps: conventional top-2 of 4 large experts; fine-grained segmentation into 8 half-size experts with top-4; and shared expert isolation with 1 always-active shared expert plus top-3 of 7 routed experts, keeping active compute constant.">
+<style>
+.ink{fill:#2b2620} .ink-s{stroke:#2b2620} .muted{fill:#7a7166} .muted-s{stroke:#7a7166} .teal{fill:#0d9488} .teal-s{stroke:#0d9488} .amber{fill:#d97706} .amber-s{stroke:#d97706} .teal-soft{fill:#0d9488;fill-opacity:.14} .amber-soft{fill:#d97706;fill-opacity:.16} .ink-soft{fill:#2b2620;fill-opacity:.06}
+text{font-family:Georgia,'Times New Roman',serif;font-size:15px} .mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px} .label{font-size:13px}
+.none{fill:none}
+@media (prefers-color-scheme: dark){ .ink{fill:#e6dfd0} .ink-s{stroke:#e6dfd0} .muted{fill:#a39a8a} .muted-s{stroke:#a39a8a} .teal,.teal-soft{fill:#4fd1c5} .teal-s{stroke:#4fd1c5} .amber,.amber-soft{fill:#f5b454} .amber-s{stroke:#f5b454} .ink-soft{fill:#e6dfd0} .teal-soft{fill-opacity:.14} .amber-soft{fill-opacity:.16} .ink-soft{fill-opacity:.06} }
+</style>
+<defs>
+<marker id="a-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker>
+<marker id="a-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="teal"/></marker>
+<marker id="a-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="amber"/></marker>
+<marker id="a-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muted"/></marker>
+</defs>
+<text x="113" y="32" class="ink" text-anchor="middle">(a) Conventional</text>
+<text x="113" y="54" class="muted mono" text-anchor="middle">4 experts, top-2</text>
+<rect x="78" y="80" width="70" height="26" rx="6" class="ink-soft ink-s" stroke-width="1.5"/>
+<text x="113" y="98" class="ink label" text-anchor="middle">token</text>
+<text x="113" y="268" class="muted label" text-anchor="middle">2 large experts active</text>
+<line x1="226.5" y1="20" x2="226.5" y2="280" class="muted-s" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="340" y="32" class="ink" text-anchor="middle">(b) Fine-grained</text>
+<text x="340" y="54" class="muted mono" text-anchor="middle">m=2: 8 experts, top-4</text>
+<rect x="305" y="80" width="70" height="26" rx="6" class="ink-soft ink-s" stroke-width="1.5"/>
+<text x="340" y="98" class="ink label" text-anchor="middle">token</text>
+<text x="340" y="268" class="muted label" text-anchor="middle">4 small experts active</text>
+<line x1="453.5" y1="20" x2="453.5" y2="280" class="muted-s" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="567" y="32" class="ink" text-anchor="middle">(c) Shared isolation</text>
+<text x="567" y="54" class="muted mono" text-anchor="middle">1 shared + top-3 of 7</text>
+<rect x="532" y="80" width="70" height="26" rx="6" class="ink-soft ink-s" stroke-width="1.5"/>
+<text x="567" y="98" class="ink label" text-anchor="middle">token</text>
+<text x="567" y="268" class="muted label" text-anchor="middle">1 shared + 3 routed</text>
+<rect x="13" y="170" width="44" height="60" rx="6" class="none muted-s" stroke-width="1.5" stroke-dasharray="4 3"/>
+<rect x="65" y="170" width="44" height="60" rx="6" class="teal-soft teal-s" stroke-width="1.5"/>
+<line x1="113" y1="106" x2="87" y2="168" class="teal-s" stroke-width="1.5" marker-end="url(#a-teal)"/>
+<rect x="117" y="170" width="44" height="60" rx="6" class="teal-soft teal-s" stroke-width="1.5"/>
+<line x1="113" y1="106" x2="139" y2="168" class="teal-s" stroke-width="1.5" marker-end="url(#a-teal)"/>
+<rect x="169" y="170" width="44" height="60" rx="6" class="none muted-s" stroke-width="1.5" stroke-dasharray="4 3"/>
+<rect x="239" y="170" width="20" height="60" rx="6" class="teal-soft teal-s" stroke-width="1.5"/>
+<line x1="340" y1="106" x2="249" y2="168" class="teal-s" stroke-width="1.5" marker-end="url(#a-teal)"/>
+<rect x="265" y="170" width="20" height="60" rx="6" class="none muted-s" stroke-width="1.5" stroke-dasharray="4 3"/>
+<rect x="291" y="170" width="20" height="60" rx="6" class="none muted-s" stroke-width="1.5" stroke-dasharray="4 3"/>
+<rect x="317" y="170" width="20" height="60" rx="6" class="teal-soft teal-s" stroke-width="1.5"/>
+<line x1="340" y1="106" x2="327" y2="168" class="teal-s" stroke-width="1.5" marker-end="url(#a-teal)"/>
+<rect x="343" y="170" width="20" height="60" rx="6" class="teal-soft teal-s" stroke-width="1.5"/>
+<line x1="340" y1="106" x2="353" y2="168" class="teal-s" stroke-width="1.5" marker-end="url(#a-teal)"/>
+<rect x="369" y="170" width="20" height="60" rx="6" class="none muted-s" stroke-width="1.5" stroke-dasharray="4 3"/>
+<rect x="395" y="170" width="20" height="60" rx="6" class="teal-soft teal-s" stroke-width="1.5"/>
+<line x1="340" y1="106" x2="405" y2="168" class="teal-s" stroke-width="1.5" marker-end="url(#a-teal)"/>
+<rect x="421" y="170" width="20" height="60" rx="6" class="none muted-s" stroke-width="1.5" stroke-dasharray="4 3"/>
+<rect x="467" y="170" width="20" height="60" rx="6" class="ink-soft ink-s" stroke-width="2"/>
+<line x1="567" y1="106" x2="477" y2="168" class="ink-s" stroke-width="1.5" marker-end="url(#a-ink)"/>
+<text x="477" y="248" class="ink label" text-anchor="middle">shared</text>
+<rect x="501" y="170" width="20" height="60" rx="6" class="none muted-s" stroke-width="1.5" stroke-dasharray="4 3"/>
+<rect x="525" y="170" width="20" height="60" rx="6" class="teal-soft teal-s" stroke-width="1.5"/>
+<line x1="567" y1="106" x2="535" y2="168" class="teal-s" stroke-width="1.5" marker-end="url(#a-teal)"/>
+<rect x="549" y="170" width="20" height="60" rx="6" class="none muted-s" stroke-width="1.5" stroke-dasharray="4 3"/>
+<rect x="573" y="170" width="20" height="60" rx="6" class="teal-soft teal-s" stroke-width="1.5"/>
+<line x1="567" y1="106" x2="583" y2="168" class="teal-s" stroke-width="1.5" marker-end="url(#a-teal)"/>
+<rect x="597" y="170" width="20" height="60" rx="6" class="none muted-s" stroke-width="1.5" stroke-dasharray="4 3"/>
+<rect x="621" y="170" width="20" height="60" rx="6" class="teal-soft teal-s" stroke-width="1.5"/>
+<line x1="567" y1="106" x2="631" y2="168" class="teal-s" stroke-width="1.5" marker-end="url(#a-teal)"/>
+<rect x="645" y="170" width="20" height="60" rx="6" class="none muted-s" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="340" y="306" class="muted label" text-anchor="middle">same active compute per token in all three</text>
+</svg>

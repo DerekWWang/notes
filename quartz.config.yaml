@@ -1,0 +1,61 @@
+# Only what differs from Quartz's defaults. Every option: https://quartz.jzhao.xyz/configuration
+extends: default
+configuration:
+  pageTitle: Derek's Notes
+  baseUrl: rak505.dev/notes
+  analytics: null
+  # In-page navigation would also catch links to the rest of rak505.dev and break those pages.
+  enableSPA: false
+  theme:
+    # Fonts are downloaded at build time and served from this site.
+    cdnCaching: false
+    typography:
+      header: Crimson Pro
+      body: Crimson Pro
+      code: IBM Plex Mono
+    # White and blue; black and orange. Same colors as rak505.dev.
+    colors:
+      lightMode:
+        light: "#ffffff"
+        lightgray: "#e3e5e8"
+        gray: "#5f6368"
+        darkgray: "#3c4043"
+        dark: "#202124"
+        secondary: "#1a73e8"
+        tertiary: "#1967d2"
+        highlight: rgba(26, 115, 232, 0.08)
+        textHighlight: "#fde29399"
+      darkMode:
+        light: "#0a0a0a"
+        lightgray: "#2a2a2a"
+        gray: "#9a9a9a"
+        darkgray: "#d4d4d4"
+        dark: "#ededed"
+        secondary: "#ff7a1a"
+        tertiary: "#ff8f3d"
+        highlight: rgba(255, 122, 26, 0.12)
+        textHighlight: "#ff7a1a55"
+plugins:
+  - source: "@quartz-community/created-modified-date"
+    options:
+      defaultDateType: created
+  - source: "@quartz-community/note-properties"
+    options:
+      hidePropertiesView: true
+  - source: "@quartz-community/reader-mode"
+    enabled: false
+  # Show every note, not only the ones linked to this page.
+  - source: "@quartz-community/graph"
+    options:
+      localGraph:
+        depth: -1
+        centerForce: 1
+  # The site is served under rak505.dev, not from a domain of its own.
+  - source: "@quartz-community/cname"
+    enabled: false
+  - source: "@quartz-community/footer"
+    options:
+      links:
+        About Derek: https://rak505.dev
+        GitHub: https://github.com/DerekWWang
+        Discord Community: null

@@ -1,0 +1,29 @@
+name: Publish notes
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: https://rak505.dev/notes/
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0 # dates of notes without a `date` come from git
+      - uses: quartz-community/action@v1
+        with:
+          quartz-version: 5.5.0
+      - uses: actions/deploy-pages@v5

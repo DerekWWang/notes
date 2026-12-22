@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 316" role="img" aria-label="Hash routing: each token id passes through a fixed hash mod 4 to pick an expert, with no learned gate; both occurrences of the token the go to the same expert.">
+<style>
+.ink{fill:#2b2620} .ink-s{stroke:#2b2620} .muted{fill:#7a7166} .muted-s{stroke:#7a7166} .teal{fill:#0d9488} .teal-s{stroke:#0d9488} .amber{fill:#d97706} .amber-s{stroke:#d97706} .teal-soft{fill:#0d9488;fill-opacity:.14} .amber-soft{fill:#d97706;fill-opacity:.16} .ink-soft{fill:#2b2620;fill-opacity:.06}
+text{font-family:Georgia,'Times New Roman',serif;font-size:15px} .mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px} .label{font-size:13px}
+.none{fill:none}
+@media (prefers-color-scheme: dark){ .ink{fill:#e6dfd0} .ink-s{stroke:#e6dfd0} .muted{fill:#a39a8a} .muted-s{stroke:#a39a8a} .teal,.teal-soft{fill:#4fd1c5} .teal-s{stroke:#4fd1c5} .amber,.amber-soft{fill:#f5b454} .amber-s{stroke:#f5b454} .ink-soft{fill:#e6dfd0} .teal-soft{fill-opacity:.14} .amber-soft{fill-opacity:.16} .ink-soft{fill-opacity:.06} }
+</style>
+<defs>
+<marker id="a-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ink"/></marker>
+<marker id="a-teal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="teal"/></marker>
+<marker id="a-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="amber"/></marker>
+<marker id="a-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="muted"/></marker>
+</defs>
+<text x="65" y="40" class="muted label" text-anchor="middle">token</text>
+<text x="217" y="40" class="muted label" text-anchor="middle">fixed hash, no learned gate</text>
+<text x="560" y="40" class="muted label" text-anchor="middle">experts</text>
+<rect x="520" y="62" width="80" height="36" rx="6" class="teal-soft teal-s" stroke-width="1.5"/>
+<text x="560" y="84" class="teal mono" text-anchor="middle">E0</text>
+<rect x="520" y="117" width="80" height="36" rx="6" class="teal-soft teal-s" stroke-width="1.5"/>
+<text x="560" y="139" class="teal mono" text-anchor="middle">E1</text>
+<rect x="520" y="172" width="80" height="36" rx="6" class="teal-soft teal-s" stroke-width="1.5"/>
+<text x="560" y="194" class="teal mono" text-anchor="middle">E2</text>
+<rect x="520" y="227" width="80" height="36" rx="6" class="teal-soft teal-s" stroke-width="1.5"/>
+<text x="560" y="249" class="teal mono" text-anchor="middle">E3</text>
+<rect x="30" y="55" width="70" height="30" rx="6" class="ink-soft ink-s" stroke-width="1.5"/>
+<text x="65" y="74" class="ink mono" text-anchor="middle">the</text>
+<line x1="100" y1="70" x2="130" y2="70" class="ink-s" stroke-width="1.5" marker-end="url(#a-ink)"/>
+<rect x="132" y="55" width="170" height="30" rx="6" class="ink-soft muted-s" stroke-width="1.5"/>
+<text x="217" y="74" class="ink mono" text-anchor="middle">hash(id) mod 4 = 2</text>
+<line x1="302" y1="70" x2="518" y2="190" class="teal-s" stroke-width="1.5" marker-end="url(#a-teal)"/>
+<rect x="30" y="100" width="70" height="30" rx="6" class="ink-soft ink-s" stroke-width="1.5"/>
+<text x="65" y="119" class="ink mono" text-anchor="middle">cat</text>
+<line x1="100" y1="115" x2="130" y2="115" class="ink-s" stroke-width="1.5" marker-end="url(#a-ink)"/>
+<rect x="132" y="100" width="170" height="30" rx="6" class="ink-soft muted-s" stroke-width="1.5"/>
+<text x="217" y="119" class="ink mono" text-anchor="middle">hash(id) mod 4 = 0</text>
+<line x1="302" y1="115" x2="518" y2="80" class="teal-s" stroke-width="1.5" marker-end="url(#a-teal)"/>
+<rect x="30" y="145" width="70" height="30" rx="6" class="ink-soft ink-s" stroke-width="1.5"/>
+<text x="65" y="164" class="ink mono" text-anchor="middle">sat</text>
+<line x1="100" y1="160" x2="130" y2="160" class="ink-s" stroke-width="1.5" marker-end="url(#a-ink)"/>
+<rect x="132" y="145" width="170" height="30" rx="6" class="ink-soft muted-s" stroke-width="1.5"/>
+<text x="217" y="164" class="ink mono" text-anchor="middle">hash(id) mod 4 = 3</text>
+<line x1="302" y1="160" x2="518" y2="245" class="teal-s" stroke-width="1.5" marker-end="url(#a-teal)"/>
+<rect x="30" y="190" width="70" height="30" rx="6" class="ink-soft ink-s" stroke-width="1.5"/>
+<text x="65" y="209" class="ink mono" text-anchor="middle">on</text>
+<line x1="100" y1="205" x2="130" y2="205" class="ink-s" stroke-width="1.5" marker-end="url(#a-ink)"/>
+<rect x="132" y="190" width="170" height="30" rx="6" class="ink-soft muted-s" stroke-width="1.5"/>
+<text x="217" y="209" class="ink mono" text-anchor="middle">hash(id) mod 4 = 1</text>
+<line x1="302" y1="205" x2="518" y2="135" class="teal-s" stroke-width="1.5" marker-end="url(#a-teal)"/>
+<rect x="30" y="235" width="70" height="30" rx="6" class="ink-soft ink-s" stroke-width="1.5"/>
+<text x="65" y="254" class="ink mono" text-anchor="middle">the</text>
+<line x1="100" y1="250" x2="130" y2="250" class="ink-s" stroke-width="1.5" marker-end="url(#a-ink)"/>
+<rect x="132" y="235" width="170" height="30" rx="6" class="ink-soft muted-s" stroke-width="1.5"/>
+<text x="217" y="254" class="ink mono" text-anchor="middle">hash(id) mod 4 = 2</text>
+<line x1="302" y1="250" x2="518" y2="190" class="teal-s" stroke-width="1.5" marker-end="url(#a-teal)"/>
+<text x="340" y="300" class="muted label" text-anchor="middle">the same token always reaches the same expert</text>
+</svg>
