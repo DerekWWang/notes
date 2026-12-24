@@ -3,7 +3,14 @@ extends: default
 configuration:
   pageTitle: Derek's Notes
   baseUrl: rak505.dev/notes
-  analytics: null
+  # Visits are counted together with the rest of rak505.dev, by the script in
+  # github.com/DerekWWang/personal-site (web/public/visits.js). Quartz has no provider for that
+  # tracker (Liwan), so this uses the umami one, which adds a script tag for any address.
+  analytics:
+    provider: umami
+    host: https://rak505.dev
+    script: visits.js
+    websiteId: rak505.dev
   # In-page navigation would also catch links to the rest of rak505.dev and break those pages.
   enableSPA: false
   theme:
