@@ -40,6 +40,11 @@ article h4 { font-size: 1.125rem; font-weight: 600; }
 article img { display: block; margin-inline: auto; }
 .katex-display { overflow-x: auto; overflow-y: hidden; }
 
+@media #{$mobile} {
+  article .table-container table { margin-inline: 0; font-family: var(--ui); font-size: 0.8125rem; }
+  article .table-container :is(th, td) { padding: 0.5rem 0.75rem 0.5rem 0; line-height: 1.45; }
+}
+
 // Dates and reading time only mean something on notes.
 body[data-slug$="index"] .content-meta { display: none; }
 
@@ -69,6 +74,9 @@ body[data-slug="index"] {
     padding: 0.75rem;
     background-size: contain !important;
   }
+  // A note without a cover gets a text-only card, and a card on its own fills the row.
+  .bases-card-cover:not([style*="background-image"]) { display: none; }
+  .bases-card:only-child { grid-column: 1 / -1; }
   // Diagrams saved as PNG are drawn for a white page.
   .bases-card-cover[style*=".png"] { background-color: #fff; }
 
